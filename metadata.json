@@ -1,0 +1,7 @@
+{
+  "name": "Copy of VOGUE AI - Premium Fashion E-commerce",
+  "description": "A high-end fashion store featuring AI-powered styling advice, smart product search, and a seamless shopping experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
